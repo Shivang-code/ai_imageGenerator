@@ -1,0 +1,64 @@
+.ai-image-generator{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    align-items: center;
+    margin-top: 80px;
+    margin-bottom: 20px;
+    gap: 30px;
+}
+
+.header{
+    font-size: 70px;
+    font-weight: 30px;
+    padding-bottom: 30px;
+}
+.header span{
+    color: #DE1B89;
+    font-weight: 600 ;
+}
+.img_loading{
+    display: flex;
+    flex-direction: column;
+}
+
+.img_loading img{
+    width: 512px;
+}
+
+.search-box {
+    display: flex;
+    width: 100%; /* Allow it to take up available space */
+    max-width: 900px; /* Optional, limit the width */
+    height: auto; /* Let the height adjust automatically */
+    justify-content: space-between; /* Adjust spacing between children */
+    align-items: center;
+    padding: 10px 20px; /* Add some padding for aesthetics */
+    border-radius: 50px;
+    background: #1F3540; 
+    margin: auto; /* Center the box */
+ }
+ 
+ .search-input {
+     flex-grow: 1; /* Let the input take up remaining space */
+     height: 50px;
+     background: transparent;
+     border: none;
+     outline: none;
+     font-size: 18px;
+     color: white;
+     padding-left: 15px;
+ }
+ 
+ .generate-btn {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 150px; 
+   height: 50px; 
+   font-size: 18px;
+   border-radius: 50px;
+   background: #DE1B89;
+   cursor: pointer;
+ }
+ 
